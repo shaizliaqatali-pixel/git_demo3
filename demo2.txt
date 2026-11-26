@@ -1,2 +1,4 @@
 it is second file on demo.
 it is good to have knowledge of FAST API
+the core libraries are langchain and langgraph
+for database we can use the POSTGRESQL
